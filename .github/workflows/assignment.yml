@@ -1,0 +1,11 @@
+name: Run Assignment Action
+
+on:
+  workflow_dispatch: # This lets you trigger the action manually with a button click
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f1002635@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
